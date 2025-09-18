@@ -22,6 +22,7 @@ class Genre:
     drama = "drama"
     fantastic = "fantastika"
     
+    
 class Users(Base):
     __tablename__ = "users"
     
